@@ -2,4 +2,50 @@
 <ModIdsToFix>
   <!-- Marios Pizza -->
   <li>Sov.Pizza</li>
+  <!-- [CF] Better Looking Plants -->
+  <li>Better.Plants</li>
+  <!-- [CM] Ideology DLC Texture Upscale -->
+  <li>CM.Ideology.Upscaled</li>
+  <!-- [lmgginspace] Responsible sleepers -->
+  <li>lmgginspace.responsiblesleepers</li>
+  <!-- AA FancyRats -->
+  <li>ArmoredAmpharos.fancyrats</li>
+  <!-- Absolute Legends: Hair -->
+  <li>Absolute.Legends.Hair</li>
+  <!-- CCP's Stone Tweaks Vanilla -->
+  <li>cucumpear.stonetweaksvanilla</li>
+  <!-- Colonist Bar Adjuster -->
+  <li>Syrus.ColonistBarAdjuster</li>
+  <!-- Count My Mods -->
+  <li>countmymods.1trickPwnyta</li>
+  <!-- Interaction Bubbles -->
+  <li>Jaxe.Bubbles</li>
+  <!-- Adaptive Storage Framework -->
+  <li>adaptive.storage.framework</li>
+  <!-- No Job Authors -->
+  <li>Doug.NoJobAuthors</li>
+  <!-- No Selector Limit -->
+  <li>Craig.CMod.NoSelectorLimit</li>
+  <!-- Research Reinvented -->
+  <li>PeteTimesSix.ResearchReinvented</li>
+  <!-- RimHUD -->
+  <li>Jaxe.RimHUD</li>
+  <!-- Rimthemes: Stellaris Dark Mode UI -->
+  <li>GHOST023.StellarisDMTheme</li>
+  <!-- RPG Style Inventory -->
+  <li>Sandy.RPGStyleInventory</li>
+  <!-- Ultra Vanilla Theme -->
+  <li>com.yayo.ultraVanillaTheme</li>
+  <!-- Xeva's Rimhair -->
+  <li>Orion.XevaRimhair</li>
+  <!-- Death Rattle Continued [1.2+] -->
+  <li>Troopersmith1.DeathRattle</li>
+  <!-- [CF] Anomaly Upscaled -->
+  <li>cf.anomalyupscaled</li>
+  <!-- [CF] Odyssey Upscaled 4x -->
+  <li>cf.odysseyupscalled</li>
+  <!-- FenceGate Patch -->
+  <li>Yoann.FenceGatePatch</li>
+  <!-- Malnutrition Reworked -->
+  <li>GodlyAnnihilator.MalnutritionReworked</li>
 </ModIdsToFix>

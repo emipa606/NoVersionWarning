@@ -1,5 +1,33 @@
 # Changelog for NoVersionWarning
 
+1.7.4 - [b]Changes[/b]
+Added 24 mods:
+[CF] Better Looking Plants
+[CM] Ideology DLC Texture Upscale
+[lmgginspace] Responsible sleepers
+AA FancyRats
+Absolute Legends: Hair
+CCP's Stone Tweaks Vanilla
+Colonist Bar Adjuster
+Count My Mods
+Interaction Bubbles
+Adaptive Storage Framework
+No Job Authors
+No Selector Limit
+Research Reinvented
+RimHUD
+Rimthemes: Stellaris Dark Mode UI
+RPG Style Inventory
+Ultra Vanilla Theme
+Ultra Vanilla Theme for 1.6
+Xeva's Rimhair
+Death Rattle Continued [1.2+]
+[CF] Anomaly Upscaled
+[CF] Odyssey Upscaled 4x
+FenceGate Patch
+Malnutrition Reworked
+
+
 1.7.3 - [b]Changes[/b]
 Added 1 mods:
 Marios Pizza
