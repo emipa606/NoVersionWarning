@@ -190,8 +190,6 @@
   <!-- Animalstrawbed -->
   <li>tosenbo.Animalstrawbed</li>
   <li>neceros.animalmedicalbed</li>
-  <!-- Opulent Gold -->
-  <li>VisSov.floortile</li>
   <!-- AI Upscaled Textures - Mods -->
   <li>AIRetexture.Mods</li>
   <!-- Follow Me -->
@@ -379,8 +377,6 @@
   <li>deivisis.weightprice</li>
   <!-- Cook Carefully -->
   <li>8Z.CookCarefully</li>
-  <!-- Vanilla Prestige Specialist Armours Reworked -->
-  <li>PrestigeSpecialistArmours.Final</li>
   <!-- Age of Mythology Soundtrack -->
   <li>GoatBoy.AoMOST2</li>
   <!-- Perspective: Trees -->
@@ -401,16 +397,10 @@
   <li>tikubonn.CorpseTab</li>
   <!-- GreenRim -->
   <li>Brunin.GreenRim</li>
-  <!-- Royalty eye bionic -->
-  <li>sov.detvisorroyalty</li>
   <!-- Auto Animal Flap -->
   <li>mn.autoAnimalFlap</li>
-  <!-- Memorial Cross -->
-  <li>Grave.Cross</li>
   <!-- Organ Decay Variety -->
   <li>Dynamic.OrganDecayVariety</li>
-  <!-- Police Uniforms -->
-  <li>PU.LUNARTIKAAA</li>
   <!-- Retexturedapparelnopawns1.5 -->
   <li>Chad.Retexturedapparelnopawns1.5</li>
   <!-- Phase Weaponry - Revert Man in Black Change -->

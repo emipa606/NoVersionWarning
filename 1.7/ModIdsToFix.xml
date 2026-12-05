@@ -2,16 +2,8 @@
 <ModIdsToFix>
   <!-- Marios Pizza -->
   <li>Sov.Pizza</li>
-  <!-- [CF] Better Looking Plants -->
-  <li>Better.Plants</li>
   <!-- [CM] Ideology DLC Texture Upscale -->
   <li>CM.Ideology.Upscaled</li>
-  <!-- [lmgginspace] Responsible sleepers -->
-  <li>lmgginspace.responsiblesleepers</li>
-  <!-- AA FancyRats -->
-  <li>ArmoredAmpharos.fancyrats</li>
-  <!-- Absolute Legends: Hair -->
-  <li>Absolute.Legends.Hair</li>
   <!-- CCP's Stone Tweaks Vanilla -->
   <li>cucumpear.stonetweaksvanilla</li>
   <!-- Colonist Bar Adjuster -->
@@ -28,8 +20,6 @@
   <li>Craig.CMod.NoSelectorLimit</li>
   <!-- Research Reinvented -->
   <li>PeteTimesSix.ResearchReinvented</li>
-  <!-- RimHUD -->
-  <li>Jaxe.RimHUD</li>
   <!-- Rimthemes: Stellaris Dark Mode UI -->
   <li>GHOST023.StellarisDMTheme</li>
   <!-- RPG Style Inventory -->
@@ -41,9 +31,6 @@
   <!-- Death Rattle Continued [1.2+] -->
   <li>Troopersmith1.DeathRattle</li>
   <!-- [CF] Anomaly Upscaled -->
-  <li>cf.anomalyupscaled</li>
-  <!-- [CF] Odyssey Upscaled 4x -->
-  <li>cf.odysseyupscalled</li>
   <!-- FenceGate Patch -->
   <li>Yoann.FenceGatePatch</li>
   <!-- Malnutrition Reworked -->

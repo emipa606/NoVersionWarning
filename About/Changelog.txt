@@ -1,5 +1,22 @@
 # Changelog for NoVersionWarning
 
+1.7.5 - [b]Changes[/b]
+Removed 13 mods:
+Memorial Cross for version 1.6
+Memorial Cross for version 1.5
+Absolute Legends: Hair
+Police Uniforms for version 1.6
+AA FancyRats
+Royalty eye bionic for version 1.6
+RimHUD
+Opulent Gold for version 1.6
+Vanilla Prestige Specialist Armours Reworked for version 1.6
+[lmgginspace] Responsible sleepers
+[CF] Better Looking Plants
+[CF] Anomaly Upscaled 4x
+[CF] Odyssey Upscaled 4x
+
+
 1.7.4 - [b]Changes[/b]
 Added 24 mods:
 [CF] Better Looking Plants
