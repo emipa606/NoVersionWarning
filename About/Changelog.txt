@@ -1,5 +1,19 @@
 # Changelog for NoVersionWarning
 
+1.7.6 - [b]Changes[/b]
+Removed 6 mods:
+Wood Is Natural (For Trees) for version 1.6
+Wood Is Natural (For Trees) for version 1.5
+FenceGate Patch
+Sleep Meditation for version 1.5
+Interaction Bubbles
+Colonist Bar Adjuster
+Added 3 mods:
+Accurate Mortars
+Custom Guilt Duration
+Faster Deep Drills
+
+
 1.7.5 - [b]Changes[/b]
 Removed 13 mods:
 Memorial Cross for version 1.6

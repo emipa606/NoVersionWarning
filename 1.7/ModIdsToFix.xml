@@ -6,12 +6,8 @@
   <li>CM.Ideology.Upscaled</li>
   <!-- CCP's Stone Tweaks Vanilla -->
   <li>cucumpear.stonetweaksvanilla</li>
-  <!-- Colonist Bar Adjuster -->
-  <li>Syrus.ColonistBarAdjuster</li>
   <!-- Count My Mods -->
   <li>countmymods.1trickPwnyta</li>
-  <!-- Interaction Bubbles -->
-  <li>Jaxe.Bubbles</li>
   <!-- Adaptive Storage Framework -->
   <li>adaptive.storage.framework</li>
   <!-- No Job Authors -->
@@ -31,8 +27,12 @@
   <!-- Death Rattle Continued [1.2+] -->
   <li>Troopersmith1.DeathRattle</li>
   <!-- [CF] Anomaly Upscaled -->
-  <!-- FenceGate Patch -->
-  <li>Yoann.FenceGatePatch</li>
   <!-- Malnutrition Reworked -->
   <li>GodlyAnnihilator.MalnutritionReworked</li>
+  <!-- Accurate Mortars -->
+  <li>Nick2565.Accurate.Mortars</li>
+  <!-- Custom Guilt Duration -->
+  <li>flangopink.CustomGuiltDuration</li>
+  <!-- Faster Deep Drills -->
+  <li>Slashandz.FasterDeepDrills</li>
 </ModIdsToFix>
