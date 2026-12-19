@@ -29,10 +29,18 @@
   <!-- [CF] Anomaly Upscaled -->
   <!-- Malnutrition Reworked -->
   <li>GodlyAnnihilator.MalnutritionReworked</li>
-  <!-- Accurate Mortars -->
-  <li>Nick2565.Accurate.Mortars</li>
   <!-- Custom Guilt Duration -->
   <li>flangopink.CustomGuiltDuration</li>
   <!-- Faster Deep Drills -->
   <li>Slashandz.FasterDeepDrills</li>
+  <!-- Realistic Rooms Rewritten -->
+  <li>Lucifer.RealisticRooms</li>
+  <!-- Replantable Anima Trees (Continued) -->
+  <li>Spuffy.AnimaReplant</li>
+  <!-- IVF Equality -->
+  <li>kathanon.IVFEquality</li>
+  <!-- Genderbender-Patch -->
+  <li>Scorpio.GenderbenderPatch</li>
+  <!-- IVF Equality + Gender Works Compatibility -->
+  <li>alyssapaws.ivfandgenderworkscompat</li>
 </ModIdsToFix>

@@ -1,5 +1,16 @@
 # Changelog for NoVersionWarning
 
+1.7.7 - [b]Changes[/b]
+Removed 1 mods:
+Accurate Mortars
+Added 5 mods:
+Realistic Rooms Rewritten
+Replantable Anima Trees (Continued)
+IVF Equality
+Genderbender-Patch
+IVF Equality + Gender Works Compatibility
+
+
 1.7.6 - [b]Changes[/b]
 Removed 6 mods:
 Wood Is Natural (For Trees) for version 1.6
