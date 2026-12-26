@@ -33,14 +33,14 @@
   <li>flangopink.CustomGuiltDuration</li>
   <!-- Faster Deep Drills -->
   <li>Slashandz.FasterDeepDrills</li>
-  <!-- Realistic Rooms Rewritten -->
-  <li>Lucifer.RealisticRooms</li>
   <!-- Replantable Anima Trees (Continued) -->
   <li>Spuffy.AnimaReplant</li>
   <!-- IVF Equality -->
   <li>kathanon.IVFEquality</li>
   <!-- Genderbender-Patch -->
   <li>Scorpio.GenderbenderPatch</li>
-  <!-- IVF Equality + Gender Works Compatibility -->
-  <li>alyssapaws.ivfandgenderworkscompat</li>
+  <!-- Bandwidth Enhancer -->
+  <li>iexist.biotech.morebandwidth</li>
+  <!-- Scenario part no researches -->
+  <li>DimonSever000.ScenarioNoneResearches.Specific</li>
 </ModIdsToFix>

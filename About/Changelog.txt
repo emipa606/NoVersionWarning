@@ -1,5 +1,16 @@
 # Changelog for NoVersionWarning
 
+1.7.8 - [b]Changes[/b]
+Removed 4 mods:
+Realistic Rooms Rewritten
+IVF Equality + Gender Works Compatibility
+Automatic Bed Reassigment Forked for version 1.6
+Binoculars Revamp for Combat Extended for version 1.5
+Added 2 mods:
+Bandwidth Enhancer
+Scenario part no researches
+
+
 1.7.7 - [b]Changes[/b]
 Removed 1 mods:
 Accurate Mortars
